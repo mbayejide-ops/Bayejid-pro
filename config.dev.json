@@ -12,20 +12,20 @@
 	"antiInbox": false,
 	"language": "en",
 	"notesLanguage": "en",
-	"nickNameBot": "BAYEJID'S CAHATBOT 🌷",
+	"nickNameBot": "CAHATBOT 🌷",
 	"prefix": "/",
 	"adminOnly": {
 		"enable": false,
 		"ignoreCommand": []
 	},
-	"adminBot": ["61593110717514"],
+	"adminBot": ["61585149315003"],
 	"whiteListMode": {
 		"enable": false,
 		"whiteListIds": []
 	},
 	"whiteListModeThread": {
 		"enable": false,
-		"whiteListThreadIds": ["61593110717514","7898494176933427","29972797222365949","9870658263027223","6542391465853509","9577576372322277"]
+		"whiteListThreadIds": ["61585149315003","7898494176933427","29972797222365949","9870658263027223","6542391465853509","9577576372322277"]
 	},
 	"database": {
 		"type": "mongodb",
